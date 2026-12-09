@@ -1,20 +1,20 @@
 {
-  "name": "localstack_snapshot",
-  "package": "localstack-snapshot",
-  "version": "1.0.0",
-  "title": "مكتبة localstack_snapshot — مكتبة localstack_snapshot للغة APL للغة APL",
-  "description": "مكتبة localstack_snapshot للغة APL. كلمات عربية للغة APL تلف حزمة localstack_snapshot.",
-  "entry": "localstack_snapshot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "localstack-snapshot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "localstack_snapshot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-localstack_snapshot"
+ "name": "localstack_snapshot",
+ "package": "localstack-snapshot",
+ "version": "1.0.0",
+ "title": "مكتبة localstack_snapshot للغة APL",
+ "description": "مكتبة localstack_snapshot للغة APL. كلمات عربية للغة APL تلف حزمة localstack_snapshot.",
+ "entry": "localstack_snapshot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "localstack-snapshot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "localstack_snapshot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-localstack_snapshot"
 }
